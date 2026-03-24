@@ -1,0 +1,3453 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_426db4b6bcf9b582d672e73c5c8118f6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_426db4b6bcf9b582d672e73c5c8118f6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_426db4b6bcf9b582d672e73c5c8118f6 = L.map(
+                "map_426db4b6bcf9b582d672e73c5c8118f6",
+                {
+                    center: [23.98, 121.55],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_426db4b6bcf9b582d672e73c5c8118f6);
+
+            
+
+        
+    
+            var tile_layer_8cd9188f269faf6dd65ad6b7ec9f36f0 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8cd9188f269faf6dd65ad6b7ec9f36f0.addTo(map_426db4b6bcf9b582d672e73c5c8118f6);
+        
+    
+            var marker_cluster_585f5367a0cef21decee752669617114 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_899c40a286238428e55ae8cd4611ccfa = L.circleMarker(
+                [23.962025, 120.845272],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_93ae027a46b9bdc59ed6ad908f6e2d54 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_99c3cd7854e5675499bd4e9db44fa970 = $(`<div id="html_99c3cd7854e5675499bd4e9db44fa970" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>九份二山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_93ae027a46b9bdc59ed6ad908f6e2d54.setContent(html_99c3cd7854e5675499bd4e9db44fa970);
+            
+        
+
+        circle_marker_899c40a286238428e55ae8cd4611ccfa.bindPopup(popup_93ae027a46b9bdc59ed6ad908f6e2d54)
+        ;
+
+        
+    
+    
+            circle_marker_899c40a286238428e55ae8cd4611ccfa.bindTooltip(
+                `<div>
+                     九份二山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_411d9f3083c6f3072f3d7d4d8eea1f48 = L.circleMarker(
+                [25.133314, 121.740475],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_f6a18812e4b191d898746cfc34a1e381 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0ab2c4ec9cc6cf72c8425ebbdfb8c8b6 = $(`<div id="html_0ab2c4ec9cc6cf72c8425ebbdfb8c8b6" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>基隆</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_f6a18812e4b191d898746cfc34a1e381.setContent(html_0ab2c4ec9cc6cf72c8425ebbdfb8c8b6);
+            
+        
+
+        circle_marker_411d9f3083c6f3072f3d7d4d8eea1f48.bindPopup(popup_f6a18812e4b191d898746cfc34a1e381)
+        ;
+
+        
+    
+    
+            circle_marker_411d9f3083c6f3072f3d7d4d8eea1f48.bindTooltip(
+                `<div>
+                     基隆: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9bbe4354cc19e490ab912d79496c01d3 = L.circleMarker(
+                [25.164889, 121.448906],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_23a9bd7d25076d23b3dd65f5d5e2096d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_302d7596d9f2fd0a1015ad0b9fc51be5 = $(`<div id="html_302d7596d9f2fd0a1015ad0b9fc51be5" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>淡水</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_23a9bd7d25076d23b3dd65f5d5e2096d.setContent(html_302d7596d9f2fd0a1015ad0b9fc51be5);
+            
+        
+
+        circle_marker_9bbe4354cc19e490ab912d79496c01d3.bindPopup(popup_23a9bd7d25076d23b3dd65f5d5e2096d)
+        ;
+
+        
+    
+    
+            circle_marker_9bbe4354cc19e490ab912d79496c01d3.bindTooltip(
+                `<div>
+                     淡水: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_248c8905b2e0d59365ad6b9374177940 = L.circleMarker(
+                [24.959207, 121.525196],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_89ec571d207700913fe64104fd4dd3ec = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_da013bb0ab465cc54dccd1bc0ea37764 = $(`<div id="html_da013bb0ab465cc54dccd1bc0ea37764" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新北</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_89ec571d207700913fe64104fd4dd3ec.setContent(html_da013bb0ab465cc54dccd1bc0ea37764);
+            
+        
+
+        circle_marker_248c8905b2e0d59365ad6b9374177940.bindPopup(popup_89ec571d207700913fe64104fd4dd3ec)
+        ;
+
+        
+    
+    
+            circle_marker_248c8905b2e0d59365ad6b9374177940.bindTooltip(
+                `<div>
+                     新北: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd498041c7f88ae8088690728ea692d4 = L.circleMarker(
+                [25.162078, 121.544547],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_477af26c08ac359391a6d9b821af076f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_277c1dfd8c9fa67a1ad2261b9af14d30 = $(`<div id="html_277c1dfd8c9fa67a1ad2261b9af14d30" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>陽明山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_477af26c08ac359391a6d9b821af076f.setContent(html_277c1dfd8c9fa67a1ad2261b9af14d30);
+            
+        
+
+        circle_marker_dd498041c7f88ae8088690728ea692d4.bindPopup(popup_477af26c08ac359391a6d9b821af076f)
+        ;
+
+        
+    
+    
+            circle_marker_dd498041c7f88ae8088690728ea692d4.bindTooltip(
+                `<div>
+                     陽明山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_783b67b5e4f75147242b7bd0e8646667 = L.circleMarker(
+                [25.182586, 121.529731],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_fe4916b5e0b78988b3f68059eb10f0bc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d37de42e5fb7c718ecf57ed68baeddc1 = $(`<div id="html_d37de42e5fb7c718ecf57ed68baeddc1" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>鞍部</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_fe4916b5e0b78988b3f68059eb10f0bc.setContent(html_d37de42e5fb7c718ecf57ed68baeddc1);
+            
+        
+
+        circle_marker_783b67b5e4f75147242b7bd0e8646667.bindPopup(popup_fe4916b5e0b78988b3f68059eb10f0bc)
+        ;
+
+        
+    
+    
+            circle_marker_783b67b5e4f75147242b7bd0e8646667.bindTooltip(
+                `<div>
+                     鞍部: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_96cb019d4814e697ef4cc88995b560b9 = L.circleMarker(
+                [24.828575, 121.01455],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_a222e7b02fdc7283a3606a26a95df6a5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c5d30f55fb1a696eb3904bcf762228ee = $(`<div id="html_c5d30f55fb1a696eb3904bcf762228ee" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新竹</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_a222e7b02fdc7283a3606a26a95df6a5.setContent(html_c5d30f55fb1a696eb3904bcf762228ee);
+            
+        
+
+        circle_marker_96cb019d4814e697ef4cc88995b560b9.bindPopup(popup_a222e7b02fdc7283a3606a26a95df6a5)
+        ;
+
+        
+    
+    
+            circle_marker_96cb019d4814e697ef4cc88995b560b9.bindTooltip(
+                `<div>
+                     新竹: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5671d35a748a840e929df8770749f742 = L.circleMarker(
+                [24.145736, 120.684075],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_a9d08533bcc10bb4b6b508c86433d015 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_174f2dc3672d7fab97c639c3dd3205c0 = $(`<div id="html_174f2dc3672d7fab97c639c3dd3205c0" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>臺中</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_a9d08533bcc10bb4b6b508c86433d015.setContent(html_174f2dc3672d7fab97c639c3dd3205c0);
+            
+        
+
+        circle_marker_5671d35a748a840e929df8770749f742.bindPopup(popup_a9d08533bcc10bb4b6b508c86433d015)
+        ;
+
+        
+    
+    
+            circle_marker_5671d35a748a840e929df8770749f742.bindTooltip(
+                `<div>
+                     臺中: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f46411674267bdc63b604baba2275dfb = L.circleMarker(
+                [23.565503, 119.563094],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_3d64585e8d435e6f8f78f67d7ba07de9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_21aae84ffc0ab6c0adb3dd1390873838 = $(`<div id="html_21aae84ffc0ab6c0adb3dd1390873838" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>澎湖</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_3d64585e8d435e6f8f78f67d7ba07de9.setContent(html_21aae84ffc0ab6c0adb3dd1390873838);
+            
+        
+
+        circle_marker_f46411674267bdc63b604baba2275dfb.bindPopup(popup_3d64585e8d435e6f8f78f67d7ba07de9)
+        ;
+
+        
+    
+    
+            circle_marker_f46411674267bdc63b604baba2275dfb.bindTooltip(
+                `<div>
+                     澎湖: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c1539653d465e8d1542081e10522453 = L.circleMarker(
+                [23.881325, 120.90805],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_8b7c686354238ef1c5d8c00de97b8b78 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0b47fdad7ef5514e9137788bdf53e79f = $(`<div id="html_0b47fdad7ef5514e9137788bdf53e79f" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>日月潭</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_8b7c686354238ef1c5d8c00de97b8b78.setContent(html_0b47fdad7ef5514e9137788bdf53e79f);
+            
+        
+
+        circle_marker_5c1539653d465e8d1542081e10522453.bindPopup(popup_8b7c686354238ef1c5d8c00de97b8b78)
+        ;
+
+        
+    
+    
+            circle_marker_5c1539653d465e8d1542081e10522453.bindTooltip(
+                `<div>
+                     日月潭: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b6024e9272c69fb8ecefafc7cb0c77d9 = L.circleMarker(
+                [23.508208, 120.813242],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_06925fd717077e7e34f216ff55536810 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_194afa959b5343acfd8406ab521f5f6d = $(`<div id="html_194afa959b5343acfd8406ab521f5f6d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>阿里山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_06925fd717077e7e34f216ff55536810.setContent(html_194afa959b5343acfd8406ab521f5f6d);
+            
+        
+
+        circle_marker_b6024e9272c69fb8ecefafc7cb0c77d9.bindPopup(popup_06925fd717077e7e34f216ff55536810)
+        ;
+
+        
+    
+    
+            circle_marker_b6024e9272c69fb8ecefafc7cb0c77d9.bindTooltip(
+                `<div>
+                     阿里山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc6101582ea6171add1bc8c613233b53 = L.circleMarker(
+                [23.48718, 120.95943],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_2762a497a8f835b608c0445f0b877a02 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d2c8090a33f348746374f6687f890d5c = $(`<div id="html_d2c8090a33f348746374f6687f890d5c" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>玉山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_2762a497a8f835b608c0445f0b877a02.setContent(html_d2c8090a33f348746374f6687f890d5c);
+            
+        
+
+        circle_marker_fc6101582ea6171add1bc8c613233b53.bindPopup(popup_2762a497a8f835b608c0445f0b877a02)
+        ;
+
+        
+    
+    
+            circle_marker_fc6101582ea6171add1bc8c613233b53.bindTooltip(
+                `<div>
+                     玉山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_92eb8356916b242527d8f1453e917987 = L.circleMarker(
+                [23.495925, 120.432906],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_517a3215c97b9e25b6e08a7aa5ac6e49 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_25b293c0e60d0536e953cb543a705872 = $(`<div id="html_25b293c0e60d0536e953cb543a705872" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>嘉義</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_517a3215c97b9e25b6e08a7aa5ac6e49.setContent(html_25b293c0e60d0536e953cb543a705872);
+            
+        
+
+        circle_marker_92eb8356916b242527d8f1453e917987.bindPopup(popup_517a3215c97b9e25b6e08a7aa5ac6e49)
+        ;
+
+        
+    
+    
+            circle_marker_92eb8356916b242527d8f1453e917987.bindTooltip(
+                `<div>
+                     嘉義: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_76f3d3b8c0bda86ba41b93abca76d107 = L.circleMarker(
+                [22.99328, 120.20492],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_96f5a6c64b358a089bb4244b35238e0b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6b92db0c43fb68a5e370ccf05ad191ec = $(`<div id="html_6b92db0c43fb68a5e370ccf05ad191ec" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>臺南</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_96f5a6c64b358a089bb4244b35238e0b.setContent(html_6b92db0c43fb68a5e370ccf05ad191ec);
+            
+        
+
+        circle_marker_76f3d3b8c0bda86ba41b93abca76d107.bindPopup(popup_96f5a6c64b358a089bb4244b35238e0b)
+        ;
+
+        
+    
+    
+            circle_marker_76f3d3b8c0bda86ba41b93abca76d107.bindTooltip(
+                `<div>
+                     臺南: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_947506f7e7aca400dac3a64bc894cf2c = L.circleMarker(
+                [22.730432, 120.312516],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_d24d1cd5daafedd89b56e258d2f63baa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_19ea6fc89d2ccbd897bea9577b24e356 = $(`<div id="html_19ea6fc89d2ccbd897bea9577b24e356" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>高雄</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_d24d1cd5daafedd89b56e258d2f63baa.setContent(html_19ea6fc89d2ccbd897bea9577b24e356);
+            
+        
+
+        circle_marker_947506f7e7aca400dac3a64bc894cf2c.bindPopup(popup_d24d1cd5daafedd89b56e258d2f63baa)
+        ;
+
+        
+    
+    
+            circle_marker_947506f7e7aca400dac3a64bc894cf2c.bindTooltip(
+                `<div>
+                     高雄: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c32c75b2c16fcdc5bdb1210a7ed15255 = L.circleMarker(
+                [22.003897, 120.746339],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_61c2df664cd6dba4c40f81da886d4c58 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2b475e2704e4f41304556b0e3f1c7a3d = $(`<div id="html_2b475e2704e4f41304556b0e3f1c7a3d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>恆春</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_61c2df664cd6dba4c40f81da886d4c58.setContent(html_2b475e2704e4f41304556b0e3f1c7a3d);
+            
+        
+
+        circle_marker_c32c75b2c16fcdc5bdb1210a7ed15255.bindPopup(popup_61c2df664cd6dba4c40f81da886d4c58)
+        ;
+
+        
+    
+    
+            circle_marker_c32c75b2c16fcdc5bdb1210a7ed15255.bindTooltip(
+                `<div>
+                     恆春: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_94ac663f067ff7b2b6d8cd620f73c51f = L.circleMarker(
+                [24.763975, 121.756528],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_9349cc1f49544c4ea4b067b48f73c9c7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_65702f7c47d12744b70b6cfea353334a = $(`<div id="html_65702f7c47d12744b70b6cfea353334a" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>宜蘭</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_9349cc1f49544c4ea4b067b48f73c9c7.setContent(html_65702f7c47d12744b70b6cfea353334a);
+            
+        
+
+        circle_marker_94ac663f067ff7b2b6d8cd620f73c51f.bindPopup(popup_9349cc1f49544c4ea4b067b48f73c9c7)
+        ;
+
+        
+    
+    
+            circle_marker_94ac663f067ff7b2b6d8cd620f73c51f.bindTooltip(
+                `<div>
+                     宜蘭: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82784f71248bd965bdc4aea90bb7f40a = L.circleMarker(
+                [23.975128, 121.613275],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_3eb9f2f29aabcd947bec600815c1eb05 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_856c5624787dd1d9970449155922cdc7 = $(`<div id="html_856c5624787dd1d9970449155922cdc7" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>花蓮</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">12.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_3eb9f2f29aabcd947bec600815c1eb05.setContent(html_856c5624787dd1d9970449155922cdc7);
+            
+        
+
+        circle_marker_82784f71248bd965bdc4aea90bb7f40a.bindPopup(popup_3eb9f2f29aabcd947bec600815c1eb05)
+        ;
+
+        
+    
+    
+            circle_marker_82784f71248bd965bdc4aea90bb7f40a.bindTooltip(
+                `<div>
+                     花蓮: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af4755ccbd8989b753667a574b5f6b15 = L.circleMarker(
+                [23.097486, 121.373428],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_6ef39e7a047dd0945d950f5a3c8a89ed = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7ec554b0e2cad49b54dff9c865b9b549 = $(`<div id="html_7ec554b0e2cad49b54dff9c865b9b549" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>成功</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">3.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_6ef39e7a047dd0945d950f5a3c8a89ed.setContent(html_7ec554b0e2cad49b54dff9c865b9b549);
+            
+        
+
+        circle_marker_af4755ccbd8989b753667a574b5f6b15.bindPopup(popup_6ef39e7a047dd0945d950f5a3c8a89ed)
+        ;
+
+        
+    
+    
+            circle_marker_af4755ccbd8989b753667a574b5f6b15.bindTooltip(
+                `<div>
+                     成功: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4737f1dbbbc4ba2f3f73b726b0bccf8f = L.circleMarker(
+                [22.752211, 121.154586],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_919da3397554f9b5f29c1ee11fb897e6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_116cee17c675599555aed0281a4d072b = $(`<div id="html_116cee17c675599555aed0281a4d072b" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>臺東</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_919da3397554f9b5f29c1ee11fb897e6.setContent(html_116cee17c675599555aed0281a4d072b);
+            
+        
+
+        circle_marker_4737f1dbbbc4ba2f3f73b726b0bccf8f.bindPopup(popup_919da3397554f9b5f29c1ee11fb897e6)
+        ;
+
+        
+    
+    
+            circle_marker_4737f1dbbbc4ba2f3f73b726b0bccf8f.bindTooltip(
+                `<div>
+                     臺東: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd53e520c2e0c5a0651ba2d58beeb8f7 = L.circleMarker(
+                [22.35572, 120.90374],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_e6275fa26b02fdb22696711c71da42f9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_49bc35bc5dcf8a8be13911a11503185d = $(`<div id="html_49bc35bc5dcf8a8be13911a11503185d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>大武</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">2.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_e6275fa26b02fdb22696711c71da42f9.setContent(html_49bc35bc5dcf8a8be13911a11503185d);
+            
+        
+
+        circle_marker_bd53e520c2e0c5a0651ba2d58beeb8f7.bindPopup(popup_e6275fa26b02fdb22696711c71da42f9)
+        ;
+
+        
+    
+    
+            circle_marker_bd53e520c2e0c5a0651ba2d58beeb8f7.bindTooltip(
+                `<div>
+                     大武: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8120d3b9fe08035ccd8d249741428b27 = L.circleMarker(
+                [22.0369, 121.55843],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_f17b7dcd2cd9d2dfb8d0a08d0e0d6f56 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2de6736073c0a0803bfe98a00e862153 = $(`<div id="html_2de6736073c0a0803bfe98a00e862153" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>蘭嶼</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_f17b7dcd2cd9d2dfb8d0a08d0e0d6f56.setContent(html_2de6736073c0a0803bfe98a00e862153);
+            
+        
+
+        circle_marker_8120d3b9fe08035ccd8d249741428b27.bindPopup(popup_f17b7dcd2cd9d2dfb8d0a08d0e0d6f56)
+        ;
+
+        
+    
+    
+            circle_marker_8120d3b9fe08035ccd8d249741428b27.bindTooltip(
+                `<div>
+                     蘭嶼: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4a348adddd966c279874a080a10e563f = L.circleMarker(
+                [25.627975, 122.079744],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_24f3aeaf00662515aceedef5c3bdc53c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8f54b73d904182729c1e4092e8febc31 = $(`<div id="html_8f54b73d904182729c1e4092e8febc31" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>彭佳嶼</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_24f3aeaf00662515aceedef5c3bdc53c.setContent(html_8f54b73d904182729c1e4092e8febc31);
+            
+        
+
+        circle_marker_4a348adddd966c279874a080a10e563f.bindPopup(popup_24f3aeaf00662515aceedef5c3bdc53c)
+        ;
+
+        
+    
+    
+            circle_marker_4a348adddd966c279874a080a10e563f.bindTooltip(
+                `<div>
+                     彭佳嶼: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d370a43a01e010c4b9731f98f853b0c = L.circleMarker(
+                [23.25727, 119.66762],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_53c52c7fb8b60166ff80fad2493039a2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3890a2292a8eebda4e85650b24242d7a = $(`<div id="html_3890a2292a8eebda4e85650b24242d7a" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>東吉島</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_53c52c7fb8b60166ff80fad2493039a2.setContent(html_3890a2292a8eebda4e85650b24242d7a);
+            
+        
+
+        circle_marker_2d370a43a01e010c4b9731f98f853b0c.bindPopup(popup_53c52c7fb8b60166ff80fad2493039a2)
+        ;
+
+        
+    
+    
+            circle_marker_2d370a43a01e010c4b9731f98f853b0c.bindTooltip(
+                `<div>
+                     東吉島: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_90f572e54648a312d946702eb2702851 = L.circleMarker(
+                [10.370203, 114.364286],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_d7464bebd57f33158c71e8e1414cee77 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_80786f62ee64c8b8f3addf3dac79d9a9 = $(`<div id="html_80786f62ee64c8b8f3addf3dac79d9a9" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>南沙島</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_d7464bebd57f33158c71e8e1414cee77.setContent(html_80786f62ee64c8b8f3addf3dac79d9a9);
+            
+        
+
+        circle_marker_90f572e54648a312d946702eb2702851.bindPopup(popup_d7464bebd57f33158c71e8e1414cee77)
+        ;
+
+        
+    
+    
+            circle_marker_90f572e54648a312d946702eb2702851.bindTooltip(
+                `<div>
+                     南沙島: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b2b8b3c7530f05394fc36ee1bbbdc4ea = L.circleMarker(
+                [20.700856, 116.73],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_1e45e961e8f13da71a6da35de723656a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_edbe4199e8896c8913e13f0a3308bc94 = $(`<div id="html_edbe4199e8896c8913e13f0a3308bc94" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>東沙島</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_1e45e961e8f13da71a6da35de723656a.setContent(html_edbe4199e8896c8913e13f0a3308bc94);
+            
+        
+
+        circle_marker_b2b8b3c7530f05394fc36ee1bbbdc4ea.bindPopup(popup_1e45e961e8f13da71a6da35de723656a)
+        ;
+
+        
+    
+    
+            circle_marker_b2b8b3c7530f05394fc36ee1bbbdc4ea.bindTooltip(
+                `<div>
+                     東沙島: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b828c38eff51db78976eeb939709b299 = L.circleMarker(
+                [23.038386, 120.2367],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_ffdf0d5aa0405106acab16bfa5c1aace = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3f8bb7bfb04fdefb7622ab260f9a87a8 = $(`<div id="html_3f8bb7bfb04fdefb7622ab260f9a87a8" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>永康</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_ffdf0d5aa0405106acab16bfa5c1aace.setContent(html_3f8bb7bfb04fdefb7622ab260f9a87a8);
+            
+        
+
+        circle_marker_b828c38eff51db78976eeb939709b299.bindPopup(popup_ffdf0d5aa0405106acab16bfa5c1aace)
+        ;
+
+        
+    
+    
+            circle_marker_b828c38eff51db78976eeb939709b299.bindTooltip(
+                `<div>
+                     永康: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4873e957050dfd3fed6fa8a74f24951a = L.circleMarker(
+                [24.448431, 118.451786],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_bfd564c470872ba69dcad223f1e589e3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_744fae0fa7fb1baaea4303cae54be3da = $(`<div id="html_744fae0fa7fb1baaea4303cae54be3da" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>金門(東)</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_bfd564c470872ba69dcad223f1e589e3.setContent(html_744fae0fa7fb1baaea4303cae54be3da);
+            
+        
+
+        circle_marker_4873e957050dfd3fed6fa8a74f24951a.bindPopup(popup_bfd564c470872ba69dcad223f1e589e3)
+        ;
+
+        
+    
+    
+            circle_marker_4873e957050dfd3fed6fa8a74f24951a.bindTooltip(
+                `<div>
+                     金門(東): 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9e5c530b59287dedc0ba8ec6e5e8a6f5 = L.circleMarker(
+                [24.699317, 121.427133],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_d76a207e72c599acc7b932abda78eafe = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bbae2fc158851f6b0e4f606e412a56e3 = $(`<div id="html_bbae2fc158851f6b0e4f606e412a56e3" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>拉拉山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_d76a207e72c599acc7b932abda78eafe.setContent(html_bbae2fc158851f6b0e4f606e412a56e3);
+            
+        
+
+        circle_marker_9e5c530b59287dedc0ba8ec6e5e8a6f5.bindPopup(popup_d76a207e72c599acc7b932abda78eafe)
+        ;
+
+        
+    
+    
+            circle_marker_9e5c530b59287dedc0ba8ec6e5e8a6f5.bindTooltip(
+                `<div>
+                     拉拉山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a18459a22a5d51a42751a13612ce7b48 = L.circleMarker(
+                [24.352825, 121.308286],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_df9eeb8389d1b2b9208437fe8747faf7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_32d4837f35eeace6007456021983244d = $(`<div id="html_32d4837f35eeace6007456021983244d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>武陵</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_df9eeb8389d1b2b9208437fe8747faf7.setContent(html_32d4837f35eeace6007456021983244d);
+            
+        
+
+        circle_marker_a18459a22a5d51a42751a13612ce7b48.bindPopup(popup_df9eeb8389d1b2b9208437fe8747faf7)
+        ;
+
+        
+    
+    
+            circle_marker_a18459a22a5d51a42751a13612ce7b48.bindTooltip(
+                `<div>
+                     武陵: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2c25e39ea2039186116a27b6defd5e7b = L.circleMarker(
+                [25.037658, 121.514853],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_e603577fa2eff29df6193e584a639a1e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3496475afb555d01932fac914a7e811 = $(`<div id="html_a3496475afb555d01932fac914a7e811" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>臺北</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_e603577fa2eff29df6193e584a639a1e.setContent(html_a3496475afb555d01932fac914a7e811);
+            
+        
+
+        circle_marker_2c25e39ea2039186116a27b6defd5e7b.bindPopup(popup_e603577fa2eff29df6193e584a639a1e)
+        ;
+
+        
+    
+    
+            circle_marker_2c25e39ea2039186116a27b6defd5e7b.bindTooltip(
+                `<div>
+                     臺北: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_21eba41ee2618695945cad27035ffed3 = L.circleMarker(
+                [24.081389, 120.556667],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_3c558baf2dc4f6c4f257c0f879af2ad6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c0662dc9f008839787330f6f3bf8e68c = $(`<div id="html_c0662dc9f008839787330f6f3bf8e68c" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>彰師大</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_3c558baf2dc4f6c4f257c0f879af2ad6.setContent(html_c0662dc9f008839787330f6f3bf8e68c);
+            
+        
+
+        circle_marker_21eba41ee2618695945cad27035ffed3.bindPopup(popup_3c558baf2dc4f6c4f257c0f879af2ad6)
+        ;
+
+        
+    
+    
+            circle_marker_21eba41ee2618695945cad27035ffed3.bindTooltip(
+                `<div>
+                     彰師大: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a8367b407918f425d526a62a8c62277d = L.circleMarker(
+                [24.143186, 121.284231],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_74184970986a4c3d7914d2ef110776db = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cab73283b8db96be61fafb80906346da = $(`<div id="html_cab73283b8db96be61fafb80906346da" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>合歡山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_74184970986a4c3d7914d2ef110776db.setContent(html_cab73283b8db96be61fafb80906346da);
+            
+        
+
+        circle_marker_a8367b407918f425d526a62a8c62277d.bindPopup(popup_74184970986a4c3d7914d2ef110776db)
+        ;
+
+        
+    
+    
+            circle_marker_a8367b407918f425d526a62a8c62277d.bindTooltip(
+                `<div>
+                     合歡山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4ee88cb9cb9d97afe1684a0bccead4db = L.circleMarker(
+                [24.407306, 118.289281],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_fc8c4275668f396ba6d718990a3cbb38 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_469b890cf3471152b36239c4b44ac3b1 = $(`<div id="html_469b890cf3471152b36239c4b44ac3b1" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>金門</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_fc8c4275668f396ba6d718990a3cbb38.setContent(html_469b890cf3471152b36239c4b44ac3b1);
+            
+        
+
+        circle_marker_4ee88cb9cb9d97afe1684a0bccead4db.bindPopup(popup_fc8c4275668f396ba6d718990a3cbb38)
+        ;
+
+        
+    
+    
+            circle_marker_4ee88cb9cb9d97afe1684a0bccead4db.bindTooltip(
+                `<div>
+                     金門: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_146ae0c632b027d337eac031a50d4451 = L.circleMarker(
+                [26.169467, 119.923158],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_12f8f75269d8c7f61c1f5090f3616f3a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e53fcacdb4afde5d6829462c68aef8f3 = $(`<div id="html_e53fcacdb4afde5d6829462c68aef8f3" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>馬祖</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_12f8f75269d8c7f61c1f5090f3616f3a.setContent(html_e53fcacdb4afde5d6829462c68aef8f3);
+            
+        
+
+        circle_marker_146ae0c632b027d337eac031a50d4451.bindPopup(popup_12f8f75269d8c7f61c1f5090f3616f3a)
+        ;
+
+        
+    
+    
+            circle_marker_146ae0c632b027d337eac031a50d4451.bindTooltip(
+                `<div>
+                     馬祖: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2cd05ba0692b12718b10e86b3d61fe69 = L.circleMarker(
+                [23.798783, 120.217717],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_a2d6c64614b434ee2bc09f0e0d866654 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6635b15cc4c0933ba3acc7af7ac6c0aa = $(`<div id="html_6635b15cc4c0933ba3acc7af7ac6c0aa" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>麥寮</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_a2d6c64614b434ee2bc09f0e0d866654.setContent(html_6635b15cc4c0933ba3acc7af7ac6c0aa);
+            
+        
+
+        circle_marker_2cd05ba0692b12718b10e86b3d61fe69.bindPopup(popup_a2d6c64614b434ee2bc09f0e0d866654)
+        ;
+
+        
+    
+    
+            circle_marker_2cd05ba0692b12718b10e86b3d61fe69.bindTooltip(
+                `<div>
+                     麥寮: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_55078b94ff01c205e5de79ebe0d7e2d6 = L.circleMarker(
+                [25.006725, 121.047492],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_693dc8f43eac4b0b4e15128e4bb4a793 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a2b2041eaa2b44d9db30a992d2d1e09b = $(`<div id="html_a2b2041eaa2b44d9db30a992d2d1e09b" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新屋</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_693dc8f43eac4b0b4e15128e4bb4a793.setContent(html_a2b2041eaa2b44d9db30a992d2d1e09b);
+            
+        
+
+        circle_marker_55078b94ff01c205e5de79ebe0d7e2d6.bindPopup(popup_693dc8f43eac4b0b4e15128e4bb4a793)
+        ;
+
+        
+    
+    
+            circle_marker_55078b94ff01c205e5de79ebe0d7e2d6.bindTooltip(
+                `<div>
+                     新屋: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6c4a5f28d2efad7e97d6babeb103d20 = L.circleMarker(
+                [23.63353, 120.55239],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_5014920272d96055ce38c0c236110251 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7fdb6f35475935a7f09a82928ec13b83 = $(`<div id="html_7fdb6f35475935a7f09a82928ec13b83" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>古坑(花)</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_5014920272d96055ce38c0c236110251.setContent(html_7fdb6f35475935a7f09a82928ec13b83);
+            
+        
+
+        circle_marker_d6c4a5f28d2efad7e97d6babeb103d20.bindPopup(popup_5014920272d96055ce38c0c236110251)
+        ;
+
+        
+    
+    
+            circle_marker_d6c4a5f28d2efad7e97d6babeb103d20.bindTooltip(
+                `<div>
+                     古坑(花): 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d5d22514ec603ad435a5bfa50f4baecb = L.circleMarker(
+                [23.873803, 120.581286],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_599d3d2959722884ab4bff05a158bdaa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_679b0c9cff7ae75392670ec3abcebda4 = $(`<div id="html_679b0c9cff7ae75392670ec3abcebda4" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>田中</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_599d3d2959722884ab4bff05a158bdaa.setContent(html_679b0c9cff7ae75392670ec3abcebda4);
+            
+        
+
+        circle_marker_d5d22514ec603ad435a5bfa50f4baecb.bindPopup(popup_599d3d2959722884ab4bff05a158bdaa)
+        ;
+
+        
+    
+    
+            circle_marker_d5d22514ec603ad435a5bfa50f4baecb.bindTooltip(
+                `<div>
+                     田中: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3035f39716df696a0f545cf485b16e86 = L.circleMarker(
+                [25.133486, 121.469331],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_7e66f36846fa2abd3b699ae6d155d7ce = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_46f45829b1c5825d19d4e8b9025b493b = $(`<div id="html_46f45829b1c5825d19d4e8b9025b493b" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>關渡</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_7e66f36846fa2abd3b699ae6d155d7ce.setContent(html_46f45829b1c5825d19d4e8b9025b493b);
+            
+        
+
+        circle_marker_3035f39716df696a0f545cf485b16e86.bindPopup(popup_7e66f36846fa2abd3b699ae6d155d7ce)
+        ;
+
+        
+    
+    
+            circle_marker_3035f39716df696a0f545cf485b16e86.bindTooltip(
+                `<div>
+                     關渡: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b6c6c441f1a2213a4204aa309a377639 = L.circleMarker(
+                [25.051478, 121.446756],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_e31bc9c868107ab857a568f60c0b46f6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_17372524edb0c10120ce73a1c88a8470 = $(`<div id="html_17372524edb0c10120ce73a1c88a8470" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新莊</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_e31bc9c868107ab857a568f60c0b46f6.setContent(html_17372524edb0c10120ce73a1c88a8470);
+            
+        
+
+        circle_marker_b6c6c441f1a2213a4204aa309a377639.bindPopup(popup_e31bc9c868107ab857a568f60c0b46f6)
+        ;
+
+        
+    
+    
+            circle_marker_b6c6c441f1a2213a4204aa309a377639.bindTooltip(
+                `<div>
+                     新莊: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e098bfac569d9581e02d5aa1b7f28284 = L.circleMarker(
+                [24.991622, 121.491792],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_462684312349dcfd941d90b65506ea94 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_48c3d2a88c54028ba6e24286cdb1ff01 = $(`<div id="html_48c3d2a88c54028ba6e24286cdb1ff01" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>中和</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_462684312349dcfd941d90b65506ea94.setContent(html_48c3d2a88c54028ba6e24286cdb1ff01);
+            
+        
+
+        circle_marker_e098bfac569d9581e02d5aa1b7f28284.bindPopup(popup_462684312349dcfd941d90b65506ea94)
+        ;
+
+        
+    
+    
+            circle_marker_e098bfac569d9581e02d5aa1b7f28284.bindTooltip(
+                `<div>
+                     中和: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_19194cd367ea1a942293ccdccb8ab0ba = L.circleMarker(
+                [24.993969, 121.662917],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_c7953206d67008d307ddae2d7ea511dc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6c94877e9d8de12d0e49ba37a215cd1f = $(`<div id="html_6c94877e9d8de12d0e49ba37a215cd1f" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>石碇</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_c7953206d67008d307ddae2d7ea511dc.setContent(html_6c94877e9d8de12d0e49ba37a215cd1f);
+            
+        
+
+        circle_marker_19194cd367ea1a942293ccdccb8ab0ba.bindPopup(popup_c7953206d67008d307ddae2d7ea511dc)
+        ;
+
+        
+    
+    
+            circle_marker_19194cd367ea1a942293ccdccb8ab0ba.bindTooltip(
+                `<div>
+                     石碇: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82ae4a0e36e7769b718bfcbf37efbf5c = L.circleMarker(
+                [25.00235, 121.575728],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_fa91666c7defd1a81747ed65197dc157 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c716490bfec7910cbdf7b6bdb95c33ce = $(`<div id="html_c716490bfec7910cbdf7b6bdb95c33ce" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>文山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_fa91666c7defd1a81747ed65197dc157.setContent(html_c716490bfec7910cbdf7b6bdb95c33ce);
+            
+        
+
+        circle_marker_82ae4a0e36e7769b718bfcbf37efbf5c.bindPopup(popup_fa91666c7defd1a81747ed65197dc157)
+        ;
+
+        
+    
+    
+            circle_marker_82ae4a0e36e7769b718bfcbf37efbf5c.bindTooltip(
+                `<div>
+                     文山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_42722fe94a7833f08c8944b0e9e40ed3 = L.circleMarker(
+                [24.974944, 121.402008],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_0682772a84d10ca781330a2ae73eaba8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e5587323f1466306c93a6616762d5c19 = $(`<div id="html_e5587323f1466306c93a6616762d5c19" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>山佳</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_0682772a84d10ca781330a2ae73eaba8.setContent(html_e5587323f1466306c93a6616762d5c19);
+            
+        
+
+        circle_marker_42722fe94a7833f08c8944b0e9e40ed3.bindPopup(popup_0682772a84d10ca781330a2ae73eaba8)
+        ;
+
+        
+    
+    
+            circle_marker_42722fe94a7833f08c8944b0e9e40ed3.bindTooltip(
+                `<div>
+                     山佳: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea13b595fc58a2a666da092cd7f266e6 = L.circleMarker(
+                [24.848222, 121.597992],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_08300502b41120ebea6e20680e913108 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bda8b7c7b70881d42ec77a296080e0f2 = $(`<div id="html_bda8b7c7b70881d42ec77a296080e0f2" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>桶後</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">2.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_08300502b41120ebea6e20680e913108.setContent(html_bda8b7c7b70881d42ec77a296080e0f2);
+            
+        
+
+        circle_marker_ea13b595fc58a2a666da092cd7f266e6.bindPopup(popup_08300502b41120ebea6e20680e913108)
+        ;
+
+        
+    
+    
+            circle_marker_ea13b595fc58a2a666da092cd7f266e6.bindTooltip(
+                `<div>
+                     桶後: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_91d0535c7ec0a9a7033aa05e0c603b27 = L.circleMarker(
+                [25.072181, 121.380839],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_bff90634d7547a1cca6f3c2307a856cc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_08816f79f19e5c66a2a8de72d4d4ad7d = $(`<div id="html_08816f79f19e5c66a2a8de72d4d4ad7d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>林口</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_bff90634d7547a1cca6f3c2307a856cc.setContent(html_08816f79f19e5c66a2a8de72d4d4ad7d);
+            
+        
+
+        circle_marker_91d0535c7ec0a9a7033aa05e0c603b27.bindPopup(popup_bff90634d7547a1cca6f3c2307a856cc)
+        ;
+
+        
+    
+    
+            circle_marker_91d0535c7ec0a9a7033aa05e0c603b27.bindTooltip(
+                `<div>
+                     林口: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0cebc7df5ce520bb0dfbf200155b9af6 = L.circleMarker(
+                [24.940081, 121.087161],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_5bc0c8bc198e3214cf3dccc155cd249d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_522ddf12661bbba183d5b8e212645251 = $(`<div id="html_522ddf12661bbba183d5b8e212645251" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>水尾</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_5bc0c8bc198e3214cf3dccc155cd249d.setContent(html_522ddf12661bbba183d5b8e212645251);
+            
+        
+
+        circle_marker_0cebc7df5ce520bb0dfbf200155b9af6.bindPopup(popup_5bc0c8bc198e3214cf3dccc155cd249d)
+        ;
+
+        
+    
+    
+            circle_marker_0cebc7df5ce520bb0dfbf200155b9af6.bindTooltip(
+                `<div>
+                     水尾: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f63b551ffb3958c076bf549e6536848a = L.circleMarker(
+                [24.928708, 121.283289],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_f0d2f306a6efcacaab7dc2c5c2983857 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f098a12eab6a6132b7610653c6f63c24 = $(`<div id="html_f098a12eab6a6132b7610653c6f63c24" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>八德</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_f0d2f306a6efcacaab7dc2c5c2983857.setContent(html_f098a12eab6a6132b7610653c6f63c24);
+            
+        
+
+        circle_marker_f63b551ffb3958c076bf549e6536848a.bindPopup(popup_f0d2f306a6efcacaab7dc2c5c2983857)
+        ;
+
+        
+    
+    
+            circle_marker_f63b551ffb3958c076bf549e6536848a.bindTooltip(
+                `<div>
+                     八德: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e178f74acc2e5e0e6317305d1d3d67b9 = L.circleMarker(
+                [24.847447, 121.038344],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_040e92b171a46604c88161c58a4598b8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bd07c9fc079fef19f0549c3fe190536e = $(`<div id="html_bd07c9fc079fef19f0549c3fe190536e" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新埔</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_040e92b171a46604c88161c58a4598b8.setContent(html_bd07c9fc079fef19f0549c3fe190536e);
+            
+        
+
+        circle_marker_e178f74acc2e5e0e6317305d1d3d67b9.bindPopup(popup_040e92b171a46604c88161c58a4598b8)
+        ;
+
+        
+    
+    
+            circle_marker_e178f74acc2e5e0e6317305d1d3d67b9.bindTooltip(
+                `<div>
+                     新埔: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5cbd9f121212c59d600f5d395c6a4325 = L.circleMarker(
+                [24.719092, 121.283872],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_2c512edd74c94b9175814e726081dfd9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d1a8ca851c7b99be8adcb8effce37fac = $(`<div id="html_d1a8ca851c7b99be8adcb8effce37fac" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>鳥嘴山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.5 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">1.5 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">1.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_2c512edd74c94b9175814e726081dfd9.setContent(html_d1a8ca851c7b99be8adcb8effce37fac);
+            
+        
+
+        circle_marker_5cbd9f121212c59d600f5d395c6a4325.bindPopup(popup_2c512edd74c94b9175814e726081dfd9)
+        ;
+
+        
+    
+    
+            circle_marker_5cbd9f121212c59d600f5d395c6a4325.bindTooltip(
+                `<div>
+                     鳥嘴山: 0.5 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c0b38945ebe8764dab7011489f57fefd = L.circleMarker(
+                [24.618069, 120.948578],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_a2403f6ed5953d94493dc10e9feeb048 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a6e1d68f5288b60bb2c8a8e992b50ddd = $(`<div id="html_a6e1d68f5288b60bb2c8a8e992b50ddd" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>大河</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.5 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">2.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">2.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_a2403f6ed5953d94493dc10e9feeb048.setContent(html_a6e1d68f5288b60bb2c8a8e992b50ddd);
+            
+        
+
+        circle_marker_c0b38945ebe8764dab7011489f57fefd.bindPopup(popup_a2403f6ed5953d94493dc10e9feeb048)
+        ;
+
+        
+    
+    
+            circle_marker_c0b38945ebe8764dab7011489f57fefd.bindTooltip(
+                `<div>
+                     大河: 0.5 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7855fd2e6a0edca6b3f7aef6b289f844 = L.circleMarker(
+                [24.579364, 121.079947],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_580b1b872e0870a04c691297b74627f3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_91e0a2bee9f35c87ab37770bc77124e5 = $(`<div id="html_91e0a2bee9f35c87ab37770bc77124e5" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>白蘭</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.5 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_580b1b872e0870a04c691297b74627f3.setContent(html_91e0a2bee9f35c87ab37770bc77124e5);
+            
+        
+
+        circle_marker_7855fd2e6a0edca6b3f7aef6b289f844.bindPopup(popup_580b1b872e0870a04c691297b74627f3)
+        ;
+
+        
+    
+    
+            circle_marker_7855fd2e6a0edca6b3f7aef6b289f844.bindTooltip(
+                `<div>
+                     白蘭: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1bd6eb379697b7c7d97e6335fb787f80 = L.circleMarker(
+                [24.632808, 121.160575],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_ddb884adc935daca29be247b080b258d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b63128a6661f115c671df46c5d0147c3 = $(`<div id="html_b63128a6661f115c671df46c5d0147c3" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>太閣南</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.5 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">1.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">1.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_ddb884adc935daca29be247b080b258d.setContent(html_b63128a6661f115c671df46c5d0147c3);
+            
+        
+
+        circle_marker_1bd6eb379697b7c7d97e6335fb787f80.bindPopup(popup_ddb884adc935daca29be247b080b258d)
+        ;
+
+        
+    
+    
+            circle_marker_1bd6eb379697b7c7d97e6335fb787f80.bindTooltip(
+                `<div>
+                     太閣南: 0.5 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_deb787c9996f01e80f1c76008400e325 = L.circleMarker(
+                [24.554803, 121.034747],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_140dea7e550c764760897c8b25367728 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9836fa52bcd2651982a4be4717fb7fb9 = $(`<div id="html_9836fa52bcd2651982a4be4717fb7fb9" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>鳳美</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.5 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_140dea7e550c764760897c8b25367728.setContent(html_9836fa52bcd2651982a4be4717fb7fb9);
+            
+        
+
+        circle_marker_deb787c9996f01e80f1c76008400e325.bindPopup(popup_140dea7e550c764760897c8b25367728)
+        ;
+
+        
+    
+    
+            circle_marker_deb787c9996f01e80f1c76008400e325.bindTooltip(
+                `<div>
+                     鳳美: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1633e7a5538bc3fdcd61f495a0b22ba = L.circleMarker(
+                [24.414939, 120.870872],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_2d07645bc1a4c4a5cb6168c40c1ca717 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_34181dbdce4d83f642df552f5e88446f = $(`<div id="html_34181dbdce4d83f642df552f5e88446f" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>大湖</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_2d07645bc1a4c4a5cb6168c40c1ca717.setContent(html_34181dbdce4d83f642df552f5e88446f);
+            
+        
+
+        circle_marker_a1633e7a5538bc3fdcd61f495a0b22ba.bindPopup(popup_2d07645bc1a4c4a5cb6168c40c1ca717)
+        ;
+
+        
+    
+    
+            circle_marker_a1633e7a5538bc3fdcd61f495a0b22ba.bindTooltip(
+                `<div>
+                     大湖: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a605fe8a76e6892065d210f0be995c00 = L.circleMarker(
+                [24.606489, 120.783933],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_7881e7805f80debbd4ce61b8c9882655 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_125f0128e4586ad4807e35b12d880170 = $(`<div id="html_125f0128e4586ad4807e35b12d880170" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>龍溪</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_7881e7805f80debbd4ce61b8c9882655.setContent(html_125f0128e4586ad4807e35b12d880170);
+            
+        
+
+        circle_marker_a605fe8a76e6892065d210f0be995c00.bindPopup(popup_7881e7805f80debbd4ce61b8c9882655)
+        ;
+
+        
+    
+    
+            circle_marker_a605fe8a76e6892065d210f0be995c00.bindTooltip(
+                `<div>
+                     龍溪: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_46010e8618af1d8ff26b30f7589e526a = L.circleMarker(
+                [24.583486, 120.885411],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_a0d84ee8ad7f08519f3a90dc383bdb89 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fe46472029a9bb10f42467c8d4ee9b16 = $(`<div id="html_fe46472029a9bb10f42467c8d4ee9b16" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>明德</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_a0d84ee8ad7f08519f3a90dc383bdb89.setContent(html_fe46472029a9bb10f42467c8d4ee9b16);
+            
+        
+
+        circle_marker_46010e8618af1d8ff26b30f7589e526a.bindPopup(popup_a0d84ee8ad7f08519f3a90dc383bdb89)
+        ;
+
+        
+    
+    
+            circle_marker_46010e8618af1d8ff26b30f7589e526a.bindTooltip(
+                `<div>
+                     明德: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_20dd0d7be8573a823394d20a5b1cace7 = L.circleMarker(
+                [24.471892, 120.704622],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_e025f667e580ca28a9e0ba423bffb3b3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e463c9ad3568821b529e00d970b3c2e8 = $(`<div id="html_e463c9ad3568821b529e00d970b3c2e8" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>通霄</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_e025f667e580ca28a9e0ba423bffb3b3.setContent(html_e463c9ad3568821b529e00d970b3c2e8);
+            
+        
+
+        circle_marker_20dd0d7be8573a823394d20a5b1cace7.bindPopup(popup_e025f667e580ca28a9e0ba423bffb3b3)
+        ;
+
+        
+    
+    
+            circle_marker_20dd0d7be8573a823394d20a5b1cace7.bindTooltip(
+                `<div>
+                     通霄: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b9ebfe115aeb23d5e42d9ea5e14a97fd = L.circleMarker(
+                [24.572486, 120.734842],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_ecd0fcfcc761299053b277402a6f19f8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_979cd0b49203874433d862d229e5bc4b = $(`<div id="html_979cd0b49203874433d862d229e5bc4b" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>南勢</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_ecd0fcfcc761299053b277402a6f19f8.setContent(html_979cd0b49203874433d862d229e5bc4b);
+            
+        
+
+        circle_marker_b9ebfe115aeb23d5e42d9ea5e14a97fd.bindPopup(popup_ecd0fcfcc761299053b277402a6f19f8)
+        ;
+
+        
+    
+    
+            circle_marker_b9ebfe115aeb23d5e42d9ea5e14a97fd.bindTooltip(
+                `<div>
+                     南勢: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a498661525321f4b032c52207a7951e = L.circleMarker(
+                [24.678347, 121.208558],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_554c809bc2b1befe7bdeb23ea17f09f4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_968fac627e900f6ae38bd9119b81bdf7 = $(`<div id="html_968fac627e900f6ae38bd9119b81bdf7" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>梅花</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.5 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_554c809bc2b1befe7bdeb23ea17f09f4.setContent(html_968fac627e900f6ae38bd9119b81bdf7);
+            
+        
+
+        circle_marker_0a498661525321f4b032c52207a7951e.bindPopup(popup_554c809bc2b1befe7bdeb23ea17f09f4)
+        ;
+
+        
+    
+    
+            circle_marker_0a498661525321f4b032c52207a7951e.bindTooltip(
+                `<div>
+                     梅花: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1202b26245edaa28ec2d3dd8cdb4d28a = L.circleMarker(
+                [24.451272, 120.930192],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_6eb477b131d27ff70829fbcca24e9607 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3a736327ea6124c7848b9df8a2aadf9c = $(`<div id="html_3a736327ea6124c7848b9df8a2aadf9c" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>馬都安</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_6eb477b131d27ff70829fbcca24e9607.setContent(html_3a736327ea6124c7848b9df8a2aadf9c);
+            
+        
+
+        circle_marker_1202b26245edaa28ec2d3dd8cdb4d28a.bindPopup(popup_6eb477b131d27ff70829fbcca24e9607)
+        ;
+
+        
+    
+    
+            circle_marker_1202b26245edaa28ec2d3dd8cdb4d28a.bindTooltip(
+                `<div>
+                     馬都安: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b8f4a737efbf8fec4b4be75896cbf1f = L.circleMarker(
+                [24.280586, 121.026642],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_258a6855aa599fa3befa3b689d511dab = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b0c917adf126f25f6162572190c9a685 = $(`<div id="html_b0c917adf126f25f6162572190c9a685" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>雪嶺</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_258a6855aa599fa3befa3b689d511dab.setContent(html_b0c917adf126f25f6162572190c9a685);
+            
+        
+
+        circle_marker_5b8f4a737efbf8fec4b4be75896cbf1f.bindPopup(popup_258a6855aa599fa3befa3b689d511dab)
+        ;
+
+        
+    
+    
+            circle_marker_5b8f4a737efbf8fec4b4be75896cbf1f.bindTooltip(
+                `<div>
+                     雪嶺: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_757bc309f653fb09b798d923c1229f17 = L.circleMarker(
+                [24.368617, 120.940228],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_0ce9df7047be0259c98643ce93a6aa75 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fe53deba96fc5ebdf64775dd8a399a2e = $(`<div id="html_fe53deba96fc5ebdf64775dd8a399a2e" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>象鼻</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_0ce9df7047be0259c98643ce93a6aa75.setContent(html_fe53deba96fc5ebdf64775dd8a399a2e);
+            
+        
+
+        circle_marker_757bc309f653fb09b798d923c1229f17.bindPopup(popup_0ce9df7047be0259c98643ce93a6aa75)
+        ;
+
+        
+    
+    
+            circle_marker_757bc309f653fb09b798d923c1229f17.bindTooltip(
+                `<div>
+                     象鼻: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d56c39c593d97cdfb39a19aa27a643f9 = L.circleMarker(
+                [24.347703, 120.827019],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_dab6b109fc119ff066dbefb278282f3f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e8feaad924592a83c15281a0d67ba713 = $(`<div id="html_e8feaad924592a83c15281a0d67ba713" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新開</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_dab6b109fc119ff066dbefb278282f3f.setContent(html_e8feaad924592a83c15281a0d67ba713);
+            
+        
+
+        circle_marker_d56c39c593d97cdfb39a19aa27a643f9.bindPopup(popup_dab6b109fc119ff066dbefb278282f3f)
+        ;
+
+        
+    
+    
+            circle_marker_d56c39c593d97cdfb39a19aa27a643f9.bindTooltip(
+                `<div>
+                     新開: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b34d99c8c83f9a60f66fc6a2bddc5d81 = L.circleMarker(
+                [24.397972, 120.986022],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_132182536f41002e91180bcfd1b03b42 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_482662fd5d801437cccd7b154612d2fb = $(`<div id="html_482662fd5d801437cccd7b154612d2fb" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>松安</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_132182536f41002e91180bcfd1b03b42.setContent(html_482662fd5d801437cccd7b154612d2fb);
+            
+        
+
+        circle_marker_b34d99c8c83f9a60f66fc6a2bddc5d81.bindPopup(popup_132182536f41002e91180bcfd1b03b42)
+        ;
+
+        
+    
+    
+            circle_marker_b34d99c8c83f9a60f66fc6a2bddc5d81.bindTooltip(
+                `<div>
+                     松安: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c3e477eea40e2dd0e48bd601919a40c0 = L.circleMarker(
+                [24.347667, 120.640403],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_35dd9724ddb2a8288ad857f86f2b9654 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2cd13de88d7b91b97b094ef177484727 = $(`<div id="html_2cd13de88d7b91b97b094ef177484727" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>大甲</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_35dd9724ddb2a8288ad857f86f2b9654.setContent(html_2cd13de88d7b91b97b094ef177484727);
+            
+        
+
+        circle_marker_c3e477eea40e2dd0e48bd601919a40c0.bindPopup(popup_35dd9724ddb2a8288ad857f86f2b9654)
+        ;
+
+        
+    
+    
+            circle_marker_c3e477eea40e2dd0e48bd601919a40c0.bindTooltip(
+                `<div>
+                     大甲: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f62497c210ea671a5c2720589b5096af = L.circleMarker(
+                [24.246428, 120.833047],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_91dcda4c85e512938e6b4222c5798446 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_efec441762830ea4f607ae57f7cc3e3a = $(`<div id="html_efec441762830ea4f607ae57f7cc3e3a" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>東勢</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_91dcda4c85e512938e6b4222c5798446.setContent(html_efec441762830ea4f607ae57f7cc3e3a);
+            
+        
+
+        circle_marker_f62497c210ea671a5c2720589b5096af.bindPopup(popup_91dcda4c85e512938e6b4222c5798446)
+        ;
+
+        
+    
+    
+            circle_marker_f62497c210ea671a5c2720589b5096af.bindTooltip(
+                `<div>
+                     東勢: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fb94a15185c22d99c5b8048f968da212 = L.circleMarker(
+                [24.276061, 120.777644],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_9b0817598951662dfb4989823c0ef4af = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7f7a694c32811333ec794f03b56e91a5 = $(`<div id="html_7f7a694c32811333ec794f03b56e91a5" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>石岡</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_9b0817598951662dfb4989823c0ef4af.setContent(html_7f7a694c32811333ec794f03b56e91a5);
+            
+        
+
+        circle_marker_fb94a15185c22d99c5b8048f968da212.bindPopup(popup_9b0817598951662dfb4989823c0ef4af)
+        ;
+
+        
+    
+    
+            circle_marker_fb94a15185c22d99c5b8048f968da212.bindTooltip(
+                `<div>
+                     石岡: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9c8edd9f7791a2025480c4dc39eeccce = L.circleMarker(
+                [24.221361, 120.841069],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_9c7acbee98e8d63d86410df7ade9cb38 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1c776826553421e8a45073aac9429f6d = $(`<div id="html_1c776826553421e8a45073aac9429f6d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新伯公</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_9c7acbee98e8d63d86410df7ade9cb38.setContent(html_1c776826553421e8a45073aac9429f6d);
+            
+        
+
+        circle_marker_9c8edd9f7791a2025480c4dc39eeccce.bindPopup(popup_9c7acbee98e8d63d86410df7ade9cb38)
+        ;
+
+        
+    
+    
+            circle_marker_9c8edd9f7791a2025480c4dc39eeccce.bindTooltip(
+                `<div>
+                     新伯公: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c51d60e97008aca26f4cfde051cae35 = L.circleMarker(
+                [24.265689, 121.001142],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_b07df553bd4b2a440ce2e61dd569a949 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1fb1831448226d70f4692224ce1b35c9 = $(`<div id="html_1fb1831448226d70f4692224ce1b35c9" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>稍來</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_b07df553bd4b2a440ce2e61dd569a949.setContent(html_1fb1831448226d70f4692224ce1b35c9);
+            
+        
+
+        circle_marker_3c51d60e97008aca26f4cfde051cae35.bindPopup(popup_b07df553bd4b2a440ce2e61dd569a949)
+        ;
+
+        
+    
+    
+            circle_marker_3c51d60e97008aca26f4cfde051cae35.bindTooltip(
+                `<div>
+                     稍來: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_db183e90276d280c45d50751b159c7b5 = L.circleMarker(
+                [24.203483, 121.018644],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_5ff6d46c18bd0f471b12bdbda5c88818 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3c7cdc865a6dacdf5adf122cbac1b70 = $(`<div id="html_a3c7cdc865a6dacdf5adf122cbac1b70" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>上谷關</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_5ff6d46c18bd0f471b12bdbda5c88818.setContent(html_a3c7cdc865a6dacdf5adf122cbac1b70);
+            
+        
+
+        circle_marker_db183e90276d280c45d50751b159c7b5.bindPopup(popup_5ff6d46c18bd0f471b12bdbda5c88818)
+        ;
+
+        
+    
+    
+            circle_marker_db183e90276d280c45d50751b159c7b5.bindTooltip(
+                `<div>
+                     上谷關: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_37726e5390982ff426e79db229389157 = L.circleMarker(
+                [24.143442, 121.272547],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_1091e5c833597699d3613d9fea46b0e0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d6ca35c2b62995849d067ee3ee5c5382 = $(`<div id="html_d6ca35c2b62995849d067ee3ee5c5382" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>合歡山頂</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_1091e5c833597699d3613d9fea46b0e0.setContent(html_d6ca35c2b62995849d067ee3ee5c5382);
+            
+        
+
+        circle_marker_37726e5390982ff426e79db229389157.bindPopup(popup_1091e5c833597699d3613d9fea46b0e0)
+        ;
+
+        
+    
+    
+            circle_marker_37726e5390982ff426e79db229389157.bindTooltip(
+                `<div>
+                     合歡山頂: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_278b20c8bc021523394f850fe7911393 = L.circleMarker(
+                [23.25163, 120.57636],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_8b9a2ddfdd31cc8c4b23c728add223f8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a86aad33df88cae9ddaab9a3e054eb82 = $(`<div id="html_a86aad33df88cae9ddaab9a3e054eb82" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>菜瓜坪</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_8b9a2ddfdd31cc8c4b23c728add223f8.setContent(html_a86aad33df88cae9ddaab9a3e054eb82);
+            
+        
+
+        circle_marker_278b20c8bc021523394f850fe7911393.bindPopup(popup_8b9a2ddfdd31cc8c4b23c728add223f8)
+        ;
+
+        
+    
+    
+            circle_marker_278b20c8bc021523394f850fe7911393.bindTooltip(
+                `<div>
+                     菜瓜坪: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b106441df458a58547f8add9fb786f7e = L.circleMarker(
+                [23.183511, 120.484083],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_33d46d0d61222ff0eff012b2829573f4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3efb37a7fe5e93f7061e3d671e6f9a8d = $(`<div id="html_3efb37a7fe5e93f7061e3d671e6f9a8d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>楠西</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_33d46d0d61222ff0eff012b2829573f4.setContent(html_3efb37a7fe5e93f7061e3d671e6f9a8d);
+            
+        
+
+        circle_marker_b106441df458a58547f8add9fb786f7e.bindPopup(popup_33d46d0d61222ff0eff012b2829573f4)
+        ;
+
+        
+    
+    
+            circle_marker_b106441df458a58547f8add9fb786f7e.bindTooltip(
+                `<div>
+                     楠西: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc7fb14f2bebfc4f27795c9a4d3eacc9 = L.circleMarker(
+                [23.406728, 120.654417],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_1e0fa57300bb4dbf72a1c77f98ab50dd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_07e1419ae30a7ab3a67cae40f154eae0 = $(`<div id="html_07e1419ae30a7ab3a67cae40f154eae0" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>龍美</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_1e0fa57300bb4dbf72a1c77f98ab50dd.setContent(html_07e1419ae30a7ab3a67cae40f154eae0);
+            
+        
+
+        circle_marker_cc7fb14f2bebfc4f27795c9a4d3eacc9.bindPopup(popup_1e0fa57300bb4dbf72a1c77f98ab50dd)
+        ;
+
+        
+    
+    
+            circle_marker_cc7fb14f2bebfc4f27795c9a4d3eacc9.bindTooltip(
+                `<div>
+                     龍美: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f57b98f2288624bdd4f93b54283af25 = L.circleMarker(
+                [23.324361, 120.582017],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_29210b9eb649cb54a7458ffcfd81fb3a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f449e11514df203df3f2fedba6cf1df6 = $(`<div id="html_f449e11514df203df3f2fedba6cf1df6" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>馬頭山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_29210b9eb649cb54a7458ffcfd81fb3a.setContent(html_f449e11514df203df3f2fedba6cf1df6);
+            
+        
+
+        circle_marker_0f57b98f2288624bdd4f93b54283af25.bindPopup(popup_29210b9eb649cb54a7458ffcfd81fb3a)
+        ;
+
+        
+    
+    
+            circle_marker_0f57b98f2288624bdd4f93b54283af25.bindTooltip(
+                `<div>
+                     馬頭山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2b871f03f97fa8ef5d65546c96073118 = L.circleMarker(
+                [23.241856, 120.641658],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_68056cd541c483d67f88e410c810fd32 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1e623f8336a9ce7117bcb865521617ff = $(`<div id="html_1e623f8336a9ce7117bcb865521617ff" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>表湖</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_68056cd541c483d67f88e410c810fd32.setContent(html_1e623f8336a9ce7117bcb865521617ff);
+            
+        
+
+        circle_marker_2b871f03f97fa8ef5d65546c96073118.bindPopup(popup_68056cd541c483d67f88e410c810fd32)
+        ;
+
+        
+    
+    
+            circle_marker_2b871f03f97fa8ef5d65546c96073118.bindTooltip(
+                `<div>
+                     表湖: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a03cedb9311d2b7cda2ae3b9b4b67069 = L.circleMarker(
+                [23.112883, 120.297219],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_e45d130c289b4b1c197da097bb2a071b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c0b2cda1c9b5589f23233108b7e0981b = $(`<div id="html_c0b2cda1c9b5589f23233108b7e0981b" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>善化</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_e45d130c289b4b1c197da097bb2a071b.setContent(html_c0b2cda1c9b5589f23233108b7e0981b);
+            
+        
+
+        circle_marker_a03cedb9311d2b7cda2ae3b9b4b67069.bindPopup(popup_e45d130c289b4b1c197da097bb2a071b)
+        ;
+
+        
+    
+    
+            circle_marker_a03cedb9311d2b7cda2ae3b9b4b67069.bindTooltip(
+                `<div>
+                     善化: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c13a2e160cf0a5d0c890072c66de55d5 = L.circleMarker(
+                [23.219681, 120.497328],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_369120dd6b46741e7013dc8004bc6f46 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2c102c5eda633c89321887de821f3b1e = $(`<div id="html_2c102c5eda633c89321887de821f3b1e" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>曾文</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_369120dd6b46741e7013dc8004bc6f46.setContent(html_2c102c5eda633c89321887de821f3b1e);
+            
+        
+
+        circle_marker_c13a2e160cf0a5d0c890072c66de55d5.bindPopup(popup_369120dd6b46741e7013dc8004bc6f46)
+        ;
+
+        
+    
+    
+            circle_marker_c13a2e160cf0a5d0c890072c66de55d5.bindTooltip(
+                `<div>
+                     曾文: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1f99b7b395b3df8e1bb1dabd96f9bbc0 = L.circleMarker(
+                [23.126042, 120.46055],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_e5d0f631e31cbace847ace97bef4eafb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9095e462864ecf388673c2cac9dbe3b9 = $(`<div id="html_9095e462864ecf388673c2cac9dbe3b9" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>玉井</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_e5d0f631e31cbace847ace97bef4eafb.setContent(html_9095e462864ecf388673c2cac9dbe3b9);
+            
+        
+
+        circle_marker_1f99b7b395b3df8e1bb1dabd96f9bbc0.bindPopup(popup_e5d0f631e31cbace847ace97bef4eafb)
+        ;
+
+        
+    
+    
+            circle_marker_1f99b7b395b3df8e1bb1dabd96f9bbc0.bindTooltip(
+                `<div>
+                     玉井: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f5f68127e5364500f88f4e5165467b7e = L.circleMarker(
+                [22.813153, 120.367789],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_b4b669f9c4f0436865f1c53e9daa3296 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_604f4ed6c9953f59cbc10af06fc28bd9 = $(`<div id="html_604f4ed6c9953f59cbc10af06fc28bd9" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>尖山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_b4b669f9c4f0436865f1c53e9daa3296.setContent(html_604f4ed6c9953f59cbc10af06fc28bd9);
+            
+        
+
+        circle_marker_f5f68127e5364500f88f4e5165467b7e.bindPopup(popup_b4b669f9c4f0436865f1c53e9daa3296)
+        ;
+
+        
+    
+    
+            circle_marker_f5f68127e5364500f88f4e5165467b7e.bindTooltip(
+                `<div>
+                     尖山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e0aa3ce3c054785cfcadd59205afd759 = L.circleMarker(
+                [22.779194, 120.494589],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_2dcc7342d9d3c84703e68669e4c22369 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fe06ab33c62decf7ae7e38844a9fc0bb = $(`<div id="html_fe06ab33c62decf7ae7e38844a9fc0bb" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>里港</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_2dcc7342d9d3c84703e68669e4c22369.setContent(html_fe06ab33c62decf7ae7e38844a9fc0bb);
+            
+        
+
+        circle_marker_e0aa3ce3c054785cfcadd59205afd759.bindPopup(popup_2dcc7342d9d3c84703e68669e4c22369)
+        ;
+
+        
+    
+    
+            circle_marker_e0aa3ce3c054785cfcadd59205afd759.bindTooltip(
+                `<div>
+                     里港: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6c8af7913e10ffcccc3e05a8224b947c = L.circleMarker(
+                [22.888322, 120.645986],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_d24bc8769ba20b53a9ffb08eec25c7a9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4c33c319362aa7c8e8d768cc8441ccbf = $(`<div id="html_4c33c319362aa7c8e8d768cc8441ccbf" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>大津</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_d24bc8769ba20b53a9ffb08eec25c7a9.setContent(html_4c33c319362aa7c8e8d768cc8441ccbf);
+            
+        
+
+        circle_marker_6c8af7913e10ffcccc3e05a8224b947c.bindPopup(popup_d24bc8769ba20b53a9ffb08eec25c7a9)
+        ;
+
+        
+    
+    
+            circle_marker_6c8af7913e10ffcccc3e05a8224b947c.bindTooltip(
+                `<div>
+                     大津: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_52b576df65be635f440da50f27b8fd84 = L.circleMarker(
+                [22.770111, 120.645222],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_05eac2614955289b5273598d9df8fe5b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9fb29239ef9e5cd146bd0d92daa3e23a = $(`<div id="html_9fb29239ef9e5cd146bd0d92daa3e23a" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>口社</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">6.5 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_05eac2614955289b5273598d9df8fe5b.setContent(html_9fb29239ef9e5cd146bd0d92daa3e23a);
+            
+        
+
+        circle_marker_52b576df65be635f440da50f27b8fd84.bindPopup(popup_05eac2614955289b5273598d9df8fe5b)
+        ;
+
+        
+    
+    
+            circle_marker_52b576df65be635f440da50f27b8fd84.bindTooltip(
+                `<div>
+                     口社: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3fb6fa68f6710f3b79128be9b11bb1df = L.circleMarker(
+                [22.935472, 120.309406],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_ec60462e294a1510a5d469aec49b7b1a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1809c48e3d3da4e7e8287de4d441a427 = $(`<div id="html_1809c48e3d3da4e7e8287de4d441a427" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>沙崙</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_ec60462e294a1510a5d469aec49b7b1a.setContent(html_1809c48e3d3da4e7e8287de4d441a427);
+            
+        
+
+        circle_marker_3fb6fa68f6710f3b79128be9b11bb1df.bindPopup(popup_ec60462e294a1510a5d469aec49b7b1a)
+        ;
+
+        
+    
+    
+            circle_marker_3fb6fa68f6710f3b79128be9b11bb1df.bindTooltip(
+                `<div>
+                     沙崙: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_62e9e79cda49e20e68eeda5a662f03cf = L.circleMarker(
+                [23.134911, 120.716711],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_221e39ff6f259904af34d4f9c7e5c46a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_93f577774cc06617387ef7ec3a4e89b5 = $(`<div id="html_93f577774cc06617387ef7ec3a4e89b5" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>高中</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_221e39ff6f259904af34d4f9c7e5c46a.setContent(html_93f577774cc06617387ef7ec3a4e89b5);
+            
+        
+
+        circle_marker_62e9e79cda49e20e68eeda5a662f03cf.bindPopup(popup_221e39ff6f259904af34d4f9c7e5c46a)
+        ;
+
+        
+    
+    
+            circle_marker_62e9e79cda49e20e68eeda5a662f03cf.bindTooltip(
+                `<div>
+                     高中: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8787d00cb00080df719d4bed53fb973c = L.circleMarker(
+                [23.154217, 120.813603],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_988b6d8577387644bec13854b406436e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e9711ce2750840c68e4dc5e17c73e437 = $(`<div id="html_e9711ce2750840c68e4dc5e17c73e437" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>小關山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_988b6d8577387644bec13854b406436e.setContent(html_e9711ce2750840c68e4dc5e17c73e437);
+            
+        
+
+        circle_marker_8787d00cb00080df719d4bed53fb973c.bindPopup(popup_988b6d8577387644bec13854b406436e)
+        ;
+
+        
+    
+    
+            circle_marker_8787d00cb00080df719d4bed53fb973c.bindTooltip(
+                `<div>
+                     小關山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6dcf2668024d8a69253d3ace03b66fcf = L.circleMarker(
+                [23.268447, 120.823556],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_861c928cde5e52fb79e502ce12ba2d3c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b06cc337a7d35b261db88972282c5e06 = $(`<div id="html_b06cc337a7d35b261db88972282c5e06" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>梅山</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_861c928cde5e52fb79e502ce12ba2d3c.setContent(html_b06cc337a7d35b261db88972282c5e06);
+            
+        
+
+        circle_marker_6dcf2668024d8a69253d3ace03b66fcf.bindPopup(popup_861c928cde5e52fb79e502ce12ba2d3c)
+        ;
+
+        
+    
+    
+            circle_marker_6dcf2668024d8a69253d3ace03b66fcf.bindTooltip(
+                `<div>
+                     梅山: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_44b0ddb22d5369d563e44938d0c816b8 = L.circleMarker(
+                [23.274033, 120.911764],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_d28097ede4a93547f7e92332aa861672 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1c627fc998e9746e934671eb3586354d = $(`<div id="html_1c627fc998e9746e934671eb3586354d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>南天池</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_d28097ede4a93547f7e92332aa861672.setContent(html_1c627fc998e9746e934671eb3586354d);
+            
+        
+
+        circle_marker_44b0ddb22d5369d563e44938d0c816b8.bindPopup(popup_d28097ede4a93547f7e92332aa861672)
+        ;
+
+        
+    
+    
+            circle_marker_44b0ddb22d5369d563e44938d0c816b8.bindTooltip(
+                `<div>
+                     南天池: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_04a6e7b6945c59dca35948cbada9dfb5 = L.circleMarker(
+                [23.463619, 120.954147],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_24980f1ba7b2bdb2acd7e6508aaf952e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e7cc31c72597954ed6bfe65a70651143 = $(`<div id="html_e7cc31c72597954ed6bfe65a70651143" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>排雲</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_24980f1ba7b2bdb2acd7e6508aaf952e.setContent(html_e7cc31c72597954ed6bfe65a70651143);
+            
+        
+
+        circle_marker_04a6e7b6945c59dca35948cbada9dfb5.bindPopup(popup_24980f1ba7b2bdb2acd7e6508aaf952e)
+        ;
+
+        
+    
+    
+            circle_marker_04a6e7b6945c59dca35948cbada9dfb5.bindTooltip(
+                `<div>
+                     排雲: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f3eb2e9f851d302d945629aebe2d325a = L.circleMarker(
+                [23.478744, 120.878939],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_76877a1a7118a2da7c9dc8f417b9cfa2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9f163d6ab49c6dec3310b0ebe9d14aff = $(`<div id="html_9f163d6ab49c6dec3310b0ebe9d14aff" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>新高口</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_76877a1a7118a2da7c9dc8f417b9cfa2.setContent(html_9f163d6ab49c6dec3310b0ebe9d14aff);
+            
+        
+
+        circle_marker_f3eb2e9f851d302d945629aebe2d325a.bindPopup(popup_76877a1a7118a2da7c9dc8f417b9cfa2)
+        ;
+
+        
+    
+    
+            circle_marker_f3eb2e9f851d302d945629aebe2d325a.bindTooltip(
+                `<div>
+                     新高口: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ee7e516f7ae5aa38e0963e4247666fd = L.circleMarker(
+                [23.279811, 120.705319],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_070c06ba02cca4a8105027f88e0e00b1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c33426188bc920d716230584abe508f5 = $(`<div id="html_c33426188bc920d716230584abe508f5" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>達卡努瓦</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_070c06ba02cca4a8105027f88e0e00b1.setContent(html_c33426188bc920d716230584abe508f5);
+            
+        
+
+        circle_marker_8ee7e516f7ae5aa38e0963e4247666fd.bindPopup(popup_070c06ba02cca4a8105027f88e0e00b1)
+        ;
+
+        
+    
+    
+            circle_marker_8ee7e516f7ae5aa38e0963e4247666fd.bindTooltip(
+                `<div>
+                     達卡努瓦: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1ed290189962b19f70835ba186394d6 = L.circleMarker(
+                [22.893178, 120.401947],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_e8352e14f427facafff9220c27ef1a2b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_66c5cdda55b48a4c8c5b0e3073edb637 = $(`<div id="html_66c5cdda55b48a4c8c5b0e3073edb637" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>古亭坑</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_e8352e14f427facafff9220c27ef1a2b.setContent(html_66c5cdda55b48a4c8c5b0e3073edb637);
+            
+        
+
+        circle_marker_a1ed290189962b19f70835ba186394d6.bindPopup(popup_e8352e14f427facafff9220c27ef1a2b)
+        ;
+
+        
+    
+    
+            circle_marker_a1ed290189962b19f70835ba186394d6.bindTooltip(
+                `<div>
+                     古亭坑: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd42753b90e3f8bbf50f88909faf9fd0 = L.circleMarker(
+                [22.709889, 120.639944],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_3fadd7bad3b51c23f0fb7bad67dc0310 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7de9a853df6f29d94443b40c60919a26 = $(`<div id="html_7de9a853df6f29d94443b40c60919a26" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>三地門</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_3fadd7bad3b51c23f0fb7bad67dc0310.setContent(html_7de9a853df6f29d94443b40c60919a26);
+            
+        
+
+        circle_marker_dd42753b90e3f8bbf50f88909faf9fd0.bindPopup(popup_3fadd7bad3b51c23f0fb7bad67dc0310)
+        ;
+
+        
+    
+    
+            circle_marker_dd42753b90e3f8bbf50f88909faf9fd0.bindTooltip(
+                `<div>
+                     三地門: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a3da18d617da17dcd5d880a8cbd49f7f = L.circleMarker(
+                [23.080106, 120.591758],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_397770080d584a7b618644204bc0b3e3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_16bf76b206a2c43fff6b2400173fb9f7 = $(`<div id="html_16bf76b206a2c43fff6b2400173fb9f7" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>甲仙</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_397770080d584a7b618644204bc0b3e3.setContent(html_16bf76b206a2c43fff6b2400173fb9f7);
+            
+        
+
+        circle_marker_a3da18d617da17dcd5d880a8cbd49f7f.bindPopup(popup_397770080d584a7b618644204bc0b3e3)
+        ;
+
+        
+    
+    
+            circle_marker_a3da18d617da17dcd5d880a8cbd49f7f.bindTooltip(
+                `<div>
+                     甲仙: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ada6cb5803b6e721992b42019c135611 = L.circleMarker(
+                [22.534361, 120.54],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_fdbf80a48b422b07da2047245ee3475e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8dda6dec98ed1df4a2c077c7abc35538 = $(`<div id="html_8dda6dec98ed1df4a2c077c7abc35538" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>潮州</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_fdbf80a48b422b07da2047245ee3475e.setContent(html_8dda6dec98ed1df4a2c077c7abc35538);
+            
+        
+
+        circle_marker_ada6cb5803b6e721992b42019c135611.bindPopup(popup_fdbf80a48b422b07da2047245ee3475e)
+        ;
+
+        
+    
+    
+            circle_marker_ada6cb5803b6e721992b42019c135611.bindTooltip(
+                `<div>
+                     潮州: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0ef023014534cf7e000bd8ffa1ae8bad = L.circleMarker(
+                [24.080775, 120.962997],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_54eb4d69479b87294feb0dd8ecab8888 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_17009c2783f4c65927680ca0b6e86c2c = $(`<div id="html_17009c2783f4c65927680ca0b6e86c2c" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>清流</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_54eb4d69479b87294feb0dd8ecab8888.setContent(html_17009c2783f4c65927680ca0b6e86c2c);
+            
+        
+
+        circle_marker_0ef023014534cf7e000bd8ffa1ae8bad.bindPopup(popup_54eb4d69479b87294feb0dd8ecab8888)
+        ;
+
+        
+    
+    
+            circle_marker_0ef023014534cf7e000bd8ffa1ae8bad.bindTooltip(
+                `<div>
+                     清流: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7bd011ce28e0b8050d2cf793fdd52032 = L.circleMarker(
+                [24.102039, 120.879897],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_50917f494e0115e6f3db536b5c5c3673 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5820eccaa7956e18a5fb76ef346249dc = $(`<div id="html_5820eccaa7956e18a5fb76ef346249dc" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>長豐</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_50917f494e0115e6f3db536b5c5c3673.setContent(html_5820eccaa7956e18a5fb76ef346249dc);
+            
+        
+
+        circle_marker_7bd011ce28e0b8050d2cf793fdd52032.bindPopup(popup_50917f494e0115e6f3db536b5c5c3673)
+        ;
+
+        
+    
+    
+            circle_marker_7bd011ce28e0b8050d2cf793fdd52032.bindTooltip(
+                `<div>
+                     長豐: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_17c91276be0321ca702d1caa9f513d45 = L.circleMarker(
+                [23.967378, 120.802189],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(marker_cluster_585f5367a0cef21decee752669617114);
+        
+    
+        var popup_86cf177ffe8d6926d8347bc08e23feed = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_add6ec491f427f16965fde6cba095023 = $(`<div id="html_add6ec491f427f16965fde6cba095023" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif;">                 <h4 style="margin: 5px 0;"><b>雙冬</b></h4>                 <table style="border-collapse: collapse;">                     <tr><td style="padding: 2px; font-weight: bold;">1小時降雨:</td><td style="padding: 2px;">0.0 mm/hr</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">3小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                     <tr><td style="padding: 2px; font-weight: bold;">24小時降雨:</td><td style="padding: 2px;">0.0 mm</td></tr>                 </table>             </div>             </div>`)[0];
+                popup_86cf177ffe8d6926d8347bc08e23feed.setContent(html_add6ec491f427f16965fde6cba095023);
+            
+        
+
+        circle_marker_17c91276be0321ca702d1caa9f513d45.bindPopup(popup_86cf177ffe8d6926d8347bc08e23feed)
+        ;
+
+        
+    
+    
+            circle_marker_17c91276be0321ca702d1caa9f513d45.bindTooltip(
+                `<div>
+                     雙冬: 0.0 mm/hr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_585f5367a0cef21decee752669617114.addTo(map_426db4b6bcf9b582d672e73c5c8118f6);
+        
+    
+            var heat_map_b7ca4c4bd78e63b7a8877b64756d1ded = L.heatLayer(
+                [[24.719092, 121.283872, 0.5], [24.618069, 120.948578, 0.5], [24.632808, 121.160575, 0.5]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 13,
+  "radius": 15,
+  "blur": 10,
+}
+            );
+        
+    
+            var layer_control_0b932ef7f53f2d89b9b020a6e9b3e129_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_8cd9188f269faf6dd65ad6b7ec9f36f0,
+                },
+                overlays :  {
+                    "\u964d\u96e8\u6e2c\u7ad9" : marker_cluster_585f5367a0cef21decee752669617114,
+                    "\u964d\u96e8\u71b1\u529b\u5716" : heat_map_b7ca4c4bd78e63b7a8877b64756d1ded,
+                },
+            };
+            let layer_control_0b932ef7f53f2d89b9b020a6e9b3e129 = L.control.layers(
+                layer_control_0b932ef7f53f2d89b9b020a6e9b3e129_layers.base_layers,
+                layer_control_0b932ef7f53f2d89b9b020a6e9b3e129_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_426db4b6bcf9b582d672e73c5c8118f6);
+
+        
+    
+            tile_layer_8cd9188f269faf6dd65ad6b7ec9f36f0.addTo(map_426db4b6bcf9b582d672e73c5c8118f6);
+        
+    
+            marker_cluster_585f5367a0cef21decee752669617114.addTo(map_426db4b6bcf9b582d672e73c5c8118f6);
+        
+</script>
+</html>

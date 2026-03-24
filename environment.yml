@@ -1,0 +1,26 @@
+name: geospatial
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - geopandas
+  - rasterio
+  - shapely
+  - fiona
+  - pyproj
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - plotly
+  - folium
+  - gdal
+  - scikit-learn
+  - jupyter
+  - pip
+  - pip:
+    - earthengine-api
+    - sentinelhub
+    - mapboxgl

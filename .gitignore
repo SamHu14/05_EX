@@ -1,0 +1,38 @@
+# 環境變數檔案
+.env
+
+# Python 環境
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 原始資料檔案（TIFF 檔案不上傳）
+data/*.tif
+data/*.tiff
+
+# 中間檔案和暫存檔
+*.tmp
+*.temp
+*.log
+
+# IDE 檔案
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 作業系統檔案
+.DS_Store
+Thumbs.db
+
+# 輸出檔案可以上傳，但排除大型二進位檔案
+# outputs/ 資料夾內容會被上傳（除了大型檔案）
